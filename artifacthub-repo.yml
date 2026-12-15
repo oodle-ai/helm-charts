@@ -1,0 +1,4 @@
+# Artifact Hub reads this file. See https://artifacthub.io/docs/topics/repositories/
+# k8s-monitoring is a copy of Grafana's chart, so it stays off Oodle's listing.
+ignore:
+  - name: k8s-monitoring
