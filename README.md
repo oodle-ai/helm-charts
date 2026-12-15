@@ -26,6 +26,17 @@ helm repo remove oodle
 
 ## Charts
 
+### oodle-k8s-observability
+
+This is the chart Oodle's docs install. It sends a cluster's metrics, logs and traces to Oodle. See the [chart's README](https://github.com/oodle-ai/oodle-k8s-observability-helm) for values, and the [Kubernetes setup guide](https://docs.oodle.ai/integrations/metrics/kubernetes/).
+
+```bash
+helm install oodle-observability oodle/oodle-k8s-observability \
+  --values my-values.yaml \
+  --namespace oodle-monitoring \
+  --create-namespace
+```
+
 ### k8s-monitoring
 
 #### Send metrics to Oodle endpoint 
