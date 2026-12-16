@@ -2347,6 +2347,55 @@ entries:
     - https://github.com/oodle-ai/helm-charts/releases/download/oodle-k8s-observability-1.0.1/oodle-k8s-observability-1.0.1.tgz
     version: 1.0.1
   oodle-k8s-observability-fargate:
+  - annotations:
+      artifacthub.io/category: monitoring-logging
+      artifacthub.io/images: |
+        - name: otel-gateway
+          image: otel/opentelemetry-collector-contrib:0.139.0
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Oodle
+          url: https://oodle.ai
+        - name: support
+          url: https://github.com/oodle-ai/oodle-k8s-observability-helm/issues
+    apiVersion: v2
+    appVersion: 0.2.1
+    created: "2026-12-16T00:53:22.631004603Z"
+    dependencies:
+    - alias: event-exporter
+      condition: event-exporter.enabled
+      name: kubernetes-event-exporter
+      repository: oci://registry-1.docker.io/bitnamicharts
+      version: ^3.0.0
+    description: One Helm chart that sends an EKS Fargate cluster's metrics, logs
+      and traces to Oodle. Oodle is observability built for agents.
+    digest: 066fa400888e44f15defdf7d2470efa74d98383f0dcbbd6496e83455627d59f2
+    home: https://github.com/oodle-ai/oodle-k8s-observability-helm
+    icon: https://www.oodle.ai/img/logo_square.png
+    keywords:
+    - oodle
+    - observability
+    - monitoring
+    - kubernetes
+    - kubernetes-monitoring
+    - eks
+    - fargate
+    - metrics
+    - logs
+    - traces
+    - opentelemetry
+    maintainers:
+    - email: support@oodle.ai
+      name: Oodle AI
+      url: https://oodle.ai
+    name: oodle-k8s-observability-fargate
+    sources:
+    - https://github.com/oodle-ai/oodle-k8s-observability-helm
+    - https://github.com/oodle-ai/helm-charts
+    type: application
+    urls:
+    - https://github.com/oodle-ai/helm-charts/releases/download/oodle-k8s-observability-fargate-0.2.3/oodle-k8s-observability-fargate-0.2.3.tgz
+    version: 0.2.3
   - apiVersion: v2
     appVersion: 0.2.1
     created: "2026-05-22T04:01:11.611442506Z"
@@ -2479,4 +2528,4 @@ entries:
     urls:
     - https://github.com/oodle-ai/helm-charts/releases/download/oodle-k8s-observability-fargate-0.1.0/oodle-k8s-observability-fargate-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-16T00:52:30.932753008Z"
+generated: "2026-12-16T00:53:22.631082997Z"
