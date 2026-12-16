@@ -472,6 +472,92 @@ entries:
     - https://github.com/oodle-ai/helm-charts/releases/download/oodle-k8s-auto-instrumentation-1.2.1/oodle-k8s-auto-instrumentation-1.2.1.tgz
     version: 1.2.1
   oodle-k8s-observability:
+  - annotations:
+      artifacthub.io/category: monitoring-logging
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Oodle
+          url: https://oodle.ai
+        - name: Setup guide
+          url: https://docs.oodle.ai/integrations/metrics/kubernetes/
+        - name: support
+          url: https://github.com/oodle-ai/oodle-k8s-observability-helm/issues
+    apiVersion: v2
+    appVersion: 1.2.2
+    created: "2026-12-16T00:52:30.932369499Z"
+    dependencies:
+    - alias: auto-instrumentation
+      condition: auto-instrumentation.enabled
+      name: oodle-k8s-auto-instrumentation
+      repository: https://oodle-ai.github.io/helm-charts
+      version: ^1.2.21
+    - alias: vector-agent
+      condition: vector-agent.enabled
+      name: vector
+      repository: https://helm.vector.dev
+      version: ^0.43.0
+    - alias: vector-aggregator
+      condition: vector-aggregator.enabled
+      name: vector
+      repository: https://helm.vector.dev
+      version: ^0.43.0
+    - alias: event-exporter
+      condition: event-exporter.enabled
+      name: kubernetes-event-exporter
+      repository: oci://registry-1.docker.io/bitnamicharts
+      version: ^3.0.0
+    - alias: vmagent
+      condition: vmagent.enabled
+      name: victoria-metrics-agent
+      repository: https://victoriametrics.github.io/helm-charts/
+      version: ^0.23.0
+    - alias: vmsingle
+      condition: vmsingle.enabled
+      name: victoria-metrics-single
+      repository: https://victoriametrics.github.io/helm-charts/
+      version: ^0.47.0
+    - alias: kube-state-metrics
+      condition: kube-state-metrics.enabled
+      name: kube-state-metrics
+      repository: https://prometheus-community.github.io/helm-charts
+      version: ^5.0.0
+    - alias: prometheus-node-exporter
+      condition: prometheus-node-exporter.enabled
+      name: prometheus-node-exporter
+      repository: https://prometheus-community.github.io/helm-charts
+      version: ^4.0.0
+    description: One Helm chart that sends a Kubernetes cluster's metrics, logs and
+      traces to Oodle. Oodle is observability built for agents.
+    digest: 1ba0ef65032cfe15517430f7763d0211f3e51496007209aff734fb705cd438ac
+    home: https://github.com/oodle-ai/oodle-k8s-observability-helm
+    icon: https://www.oodle.ai/img/logo_square.png
+    keywords:
+    - oodle
+    - observability
+    - monitoring
+    - kubernetes
+    - kubernetes-monitoring
+    - metrics
+    - logs
+    - log-management
+    - prometheus
+    - opentelemetry
+    - instrumentation
+    - eBPF
+    - apm
+    maintainers:
+    - email: support@oodle.ai
+      name: Oodle AI
+      url: https://oodle.ai
+    name: oodle-k8s-observability
+    sources:
+    - https://github.com/oodle-ai/oodle-k8s-observability-helm
+    - https://github.com/oodle-ai/helm-charts
+    - https://github.com/oodle-ai/oodle-k8s-auto-instrumentation-helm
+    type: application
+    urls:
+    - https://github.com/oodle-ai/helm-charts/releases/download/oodle-k8s-observability-1.2.3/oodle-k8s-observability-1.2.3.tgz
+    version: 1.2.3
   - apiVersion: v2
     appVersion: 1.2.1
     created: "2026-11-02T01:30:14.876213994Z"
@@ -2393,4 +2479,4 @@ entries:
     urls:
     - https://github.com/oodle-ai/helm-charts/releases/download/oodle-k8s-observability-fargate-0.1.0/oodle-k8s-observability-fargate-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-02T01:30:14.876419049Z"
+generated: "2026-12-16T00:52:30.932753008Z"
