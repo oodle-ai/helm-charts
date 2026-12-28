@@ -60,6 +60,43 @@ entries:
     - https://github.com/oodle-ai/helm-charts/releases/download/k8s-monitoring-1.2.1/k8s-monitoring-1.2.1.tgz
     version: 1.2.1
   oodle-agent:
+  - annotations:
+      artifacthub.io/category: monitoring-logging
+      artifacthub.io/license: AGPL-3.0
+      artifacthub.io/links: |
+        - name: Oodle
+          url: https://oodle.ai
+        - name: Agent docs
+          url: https://docs.oodle.ai/agents/
+        - name: support
+          url: https://github.com/oodle-ai/oodle-agent/issues
+    apiVersion: v2
+    appVersion: 1.0.5
+    created: "2026-12-28T22:23:10.143232957Z"
+    description: A lightweight agent that connects your infrastructure to Oodle over
+      secure WebSocket tunnels. Oodle is observability built for agents.
+    digest: f64ab68fa4ea734e38c7351006919e4ce9228aac1a9d89e395a7913b3171e14e
+    home: https://github.com/oodle-ai/oodle-agent
+    icon: https://www.oodle.ai/img/logo_square.png
+    keywords:
+    - oodle
+    - observability
+    - agent
+    - kubernetes
+    - websocket
+    - reverse-proxy
+    - mtls
+    maintainers:
+    - email: support@oodle.ai
+      name: Oodle AI
+      url: https://oodle.ai
+    name: oodle-agent
+    sources:
+    - https://github.com/oodle-ai/oodle-agent
+    type: application
+    urls:
+    - https://github.com/oodle-ai/helm-charts/releases/download/oodle-agent-0.1.7/oodle-agent-0.1.7.tgz
+    version: 0.1.7
   - apiVersion: v2
     appVersion: 1.0.5
     created: "2026-03-02T22:47:32.557094932Z"
@@ -2528,4 +2565,4 @@ entries:
     urls:
     - https://github.com/oodle-ai/helm-charts/releases/download/oodle-k8s-observability-fargate-0.1.0/oodle-k8s-observability-fargate-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-16T00:53:22.631082997Z"
+generated: "2026-12-28T22:23:10.143373888Z"
